@@ -1,6 +1,46 @@
 [
   {
     "type": "commit",
+    "repo": "iPet-the-screen-pet",
+    "message": "feat: choose parrot note reading range",
+    "author": "sunbang123",
+    "date": "2026-11-28T23:54:29Z",
+    "sha": "817922786e14965a2062f9dd5c8ba3b689db7da2"
+  },
+  {
+    "type": "commit",
+    "repo": "iPet-the-screen-pet",
+    "message": "feat: add note deletion and PiP speech bubbles",
+    "author": "sunbang123",
+    "date": "2026-11-28T23:49:13Z",
+    "sha": "e50cc813336cd43fcf0353f29175803063175803"
+  },
+  {
+    "type": "commit",
+    "repo": "iPet-the-screen-pet",
+    "message": "Fix image formatting in README.md\n\nUpdated images in README.md to display correctly.",
+    "author": "김선영",
+    "date": "2026-11-28T15:40:14Z",
+    "sha": "05b5fbf3e3865b93bcea68177edd0745ecd122f0"
+  },
+  {
+    "type": "commit",
+    "repo": "iPet-the-screen-pet",
+    "message": "Update README.md",
+    "author": "김선영",
+    "date": "2026-11-28T15:39:37Z",
+    "sha": "7159670a3f09fa278cdf1a17572b5124a13db004"
+  },
+  {
+    "type": "commit",
+    "repo": "iPet-the-screen-pet",
+    "message": "Update README with image and app description\n\nAdded an image to the README and provided a brief description of the iPet app.",
+    "author": "김선영",
+    "date": "2026-11-28T15:32:44Z",
+    "sha": "9bd240dc6b77eb676234dc7aed5f0d5f009e4a5f"
+  },
+  {
+    "type": "commit",
     "repo": "EcountManager",
     "message": "feat: 조회형 Ecount Manager와 메모 리모컨 확장",
     "author": "sunbang123",
@@ -984,6 +1024,6 @@
     "sha": "bbef0d1c7ed8c61342649640ae28574a88454acd"
   },
   {
-    "last_updated": "2026-11-28T11:58:12Z"
+    "last_updated": "2026-11-28T23:56:25Z"
   }
 ]
