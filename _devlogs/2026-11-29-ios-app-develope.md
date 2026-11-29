@@ -14,7 +14,7 @@ ios빌드에 맥이 필요한데 (Xcode라는 개발도구를 써야만 해서..
 
 Apple 인증서(서명) 없이 앱을 컴파일하고 .ipa 압축 파일로 묶어 GitHub에 올려주는 방식이다.
 
-<img src="/devlog_img/261129/image-1.png" width="300px">
+<img src="/devlog_img/261129/image-1.png" width="600px">
 
 빌드에도 성공하고, 아래쪽에 다운로드할수 있는 ipa파일이 생김!
 
@@ -24,11 +24,11 @@ GitHub가 제공하는 macOS 15 가상 머신을 빌려 작업이다.
 
 다만 GitHub 호스팅 macOS 러너는 Linux보다 단가가 훨씬 높아서 private 저장소로 실행하면 과금이 발생하지만 public 저장소는 예외다!
 
-<img src="/devlog_img/261129/image-2.png" width="300px">
+<img src="/devlog_img/261129/image-2.png" width="400px">
 
 아직은 서명없는 앱이라 윈도우 데스크톱에서 sideloadly 를 통해 usb에 연결해서 서명함.
 
-<img src="/devlog_img/261129/image-3.png" width="300px">
+<img src="/devlog_img/261129/image-3.jpg" width="600px">
 
 요즘 즐겨보는 재혼황후 ㅎㅎ 내가 다른일을 하고 있을때, 앵무새펫이 내가 메모한 내용을 말해준다.
 
