@@ -2,6 +2,30 @@
   {
     "type": "commit",
     "repo": "iPet-the-screen-pet",
+    "message": "chore: bump build for larger PiP text",
+    "author": "sunbang123",
+    "date": "2026-11-29T00:07:59Z",
+    "sha": "10fd7574e1d7cdcb007442a71403af1f9ac1b91f"
+  },
+  {
+    "type": "commit",
+    "repo": "iPet-the-screen-pet",
+    "message": "Update PetPiPController.swift",
+    "author": "sunbang123",
+    "date": "2026-11-29T00:07:39Z",
+    "sha": "95e3e7eaef4fecb039b02db6dfb716eb104a7685"
+  },
+  {
+    "type": "commit",
+    "repo": "iPet-the-screen-pet",
+    "message": "Update ParrotPixelArt.swift",
+    "author": "sunbang123",
+    "date": "2026-11-29T00:03:07Z",
+    "sha": "668d7d9d524781b6c49b611af143b54f3b0b3383"
+  },
+  {
+    "type": "commit",
+    "repo": "iPet-the-screen-pet",
     "message": "feat: choose parrot note reading range",
     "author": "sunbang123",
     "date": "2026-11-28T23:54:29Z",
@@ -14,30 +38,6 @@
     "author": "sunbang123",
     "date": "2026-11-28T23:49:13Z",
     "sha": "e50cc813336cd43fcf0353f29175803063175803"
-  },
-  {
-    "type": "commit",
-    "repo": "iPet-the-screen-pet",
-    "message": "Fix image formatting in README.md\n\nUpdated images in README.md to display correctly.",
-    "author": "김선영",
-    "date": "2026-11-28T15:40:14Z",
-    "sha": "05b5fbf3e3865b93bcea68177edd0745ecd122f0"
-  },
-  {
-    "type": "commit",
-    "repo": "iPet-the-screen-pet",
-    "message": "Update README.md",
-    "author": "김선영",
-    "date": "2026-11-28T15:39:37Z",
-    "sha": "7159670a3f09fa278cdf1a17572b5124a13db004"
-  },
-  {
-    "type": "commit",
-    "repo": "iPet-the-screen-pet",
-    "message": "Update README with image and app description\n\nAdded an image to the README and provided a brief description of the iPet app.",
-    "author": "김선영",
-    "date": "2026-11-28T15:32:44Z",
-    "sha": "9bd240dc6b77eb676234dc7aed5f0d5f009e4a5f"
   },
   {
     "type": "commit",
@@ -1024,6 +1024,6 @@
     "sha": "bbef0d1c7ed8c61342649640ae28574a88454acd"
   },
   {
-    "last_updated": "2026-11-28T23:56:25Z"
+    "last_updated": "2026-11-29T00:30:28Z"
   }
 ]
